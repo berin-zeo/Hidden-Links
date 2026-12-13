@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { Search, ShieldCheck, Globe2, BookOpen, Code2, LockKeyhole, Upload, ExternalLink, Github } from 'lucide-react';
+import { Search, ShieldCheck, Globe2, BookOpen, Code2, LockKeyhole, Upload, ExternalLink } from 'lucide-react';
 import { Canvas } from '@react-three/fiber';
 import { Float, Stars } from '@react-three/drei';
 
@@ -46,7 +46,7 @@ export default function App() {
 
   return <main>
     <div className="ambient"><div className="glow g1"/><div className="glow g2"/></div>
-    <nav className="nav"><a className="brand" href="#"><span className="brand-icon"><ShieldCheck size={20}/></span> HIDDEN<span className="accent">LINKS</span></a><a className="repo" href="https://github.com/berin-zeo/Hidden-Links" target="_blank" rel="noreferrer"><Github size={16}/> Repository <ExternalLink size={13}/></a></nav>
+    <nav className="nav"><a className="brand" href="#"><span className="brand-icon"><ShieldCheck size={20}/></span> HIDDEN<span className="accent">LINKS</span></a><a className="repo" href="https://github.com/berin-zeo/Hidden-Links" target="_blank" rel="noreferrer"><Code2 size={16}/> Repository <ExternalLink size={13}/></a></nav>
     <section className="hero">
       <div className="hero-copy"><div className="eyebrow"><span/> CURATED KNOWLEDGE NETWORK</div><h1>Explore beyond<br/><em>the obvious.</em></h1><p>A clean, searchable collection of useful resources for learning, privacy, defensive security, and the open web.</p><div className="hero-actions"><a className="primary" href="#directory">Explore directory <span>↗</span></a><label className="secondary"><Upload size={16}/> Import TXT<input type="file" accept=".txt,text/plain" onChange={importTxt}/></label></div></div>
       <div className="orb"><Orb/><div className="orb-tag"><Globe2 size={14}/> OPEN WEB / DISCOVER</div></div>
